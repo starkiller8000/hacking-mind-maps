@@ -1326,6 +1326,9 @@
 <node TEXT="python2.7 gopherus.py --exploit smtp" ID="ID_1362876789" CREATED="1797317793699" MODIFIED="1797317794407"/>
 </node>
 </node>
+<node TEXT="Blind SSRF" ID="ID_1483396676" CREATED="1797428079647" MODIFIED="1797428081073">
+<node TEXT="Used for enumeration" ID="ID_1046193438" CREATED="1797428084041" MODIFIED="1797428091034"/>
+</node>
 </node>
 </node>
 </node>
