@@ -2,7 +2,7 @@
 <!--To view this file, download free mind mapping software Freeplane from https://www.freeplane.org -->
 <bookmarks/>
 <node TEXT="Wi-Fi Penetration Testing Basics" FOLDED="false" ID="ID_402895346" CREATED="1793247531524" MODIFIED="1793247560178"><hook NAME="MapStyle">
-    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" auto_compact_layout="true" fit_to_viewport="false" show_icons="BESIDE_NODES" show_tags="UNDER_NODES" show_icon_for_attributes="true" show_note_icons="true" showTagCategories="false"/>
+    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" show_icon_for_attributes="true" auto_compact_layout="true" show_tags="UNDER_NODES" show_note_icons="true" fit_to_viewport="false" show_icons="BESIDE_NODES" showTagCategories="false"/>
     <tags category_separator="::"/>
 
 <map_styles>
@@ -88,7 +88,7 @@
 </node>
 <node TEXT="Testing the Clients" ID="ID_258190925" CREATED="1793249540093" MODIFIED="1793249541379"/>
 </node>
-<node TEXT="802.11 Frames and Types" FOLDED="true" POSITION="bottom_or_right" ID="ID_597632398" CREATED="1793249573845" MODIFIED="1793255328396">
+<node TEXT="802.11 Frames and Types" POSITION="bottom_or_right" ID="ID_597632398" CREATED="1793249573845" MODIFIED="1793255328396">
 <node TEXT="The IEEE 802.11 MAC Frame" FOLDED="true" ID="ID_478143928" CREATED="1793249836816" MODIFIED="1793249838507">
 <node TEXT="Frame Control" FOLDED="true" ID="ID_546882772" CREATED="1793249880003" MODIFIED="1793249892796">
 <node TEXT="This field contains tons of information such as type, subtype, protocol version, to ds (distribution system), from DS, Order, ..." ID="ID_1833115963" CREATED="1793249904688" MODIFIED="1793249908979"/>
@@ -136,7 +136,7 @@
 </node>
 </node>
 </node>
-<node TEXT="Wireshark detect Management frame" FOLDED="true" POSITION="bottom_or_right" ID="ID_1009728560" CREATED="1793255329420" MODIFIED="1793255360074">
+<node TEXT="Wireshark detect Management frame" POSITION="bottom_or_right" ID="ID_1009728560" CREATED="1793255329420" MODIFIED="1793255360074">
 <node TEXT="Beacon frames" FOLDED="true" ID="ID_555771097" CREATED="1793255374734" MODIFIED="1793255375684">
 <node TEXT="(wlan.fc.type == 0) &amp;&amp; (wlan.fc.type_subtype == 8)" ID="ID_231770205" CREATED="1793255386660" MODIFIED="1793255387338"/>
 </node>
@@ -162,7 +162,7 @@
 <node TEXT="(wlan.fc.type == 0) &amp;&amp; (wlan.fc.type_subtype == 12) or (wlan.fc.type_subtype == 10)" ID="ID_208014736" CREATED="1793255663499" MODIFIED="1793255665489"/>
 </node>
 </node>
-<node TEXT="Authentication Methods" FOLDED="true" POSITION="bottom_or_right" ID="ID_1146568706" CREATED="1793255735557" MODIFIED="1793255736621">
+<node TEXT="Authentication Methods" POSITION="bottom_or_right" ID="ID_1146568706" CREATED="1793255735557" MODIFIED="1793255736621">
 <node TEXT="Open System Authentication" FOLDED="true" ID="ID_1370775016" CREATED="1793255753502" MODIFIED="1793255754633">
 <node TEXT="does not require any shared secret or credentials for initial access, is typically used in open networks where no password is needed" ID="ID_181556320" CREATED="1793255849245" MODIFIED="1793255870152"/>
 </node>
