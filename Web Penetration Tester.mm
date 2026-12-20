@@ -1375,8 +1375,6 @@
 </node>
 </node>
 <node TEXT="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/README.md" ID="ID_1350603115" CREATED="1797491634078" MODIFIED="1797491635479"/>
-</node>
-</node>
 <node TEXT="SSTI Tools" ID="ID_42031200" CREATED="1797492201736" MODIFIED="1797492202808">
 <node TEXT="SSTImap" ID="ID_1956448962" CREATED="1797492382760" MODIFIED="1797492384150">
 <node TEXT="https://github.com/vladko312/SSTImap" ID="ID_670163346" CREATED="1797492395154" MODIFIED="1797492396248"/>
@@ -1395,6 +1393,18 @@
 </node>
 <node TEXT="obtain an interactive shell" ID="ID_1196145879" CREATED="1797492600611" MODIFIED="1797492601536">
 <node TEXT="python3 sstimap.py -u http://172.17.0.2/index.php?name=test --os-shell" ID="ID_1082649268" CREATED="1797492608381" MODIFIED="1797492611941"/>
+</node>
+</node>
+</node>
+</node>
+</node>
+<node TEXT="SSI" ID="ID_1613229275" CREATED="1797755074307" MODIFIED="1797755077286">
+<node TEXT="SSI Directives" ID="ID_1016279513" CREATED="1797755084882" MODIFIED="1797755086293">
+<node TEXT="SSI utilizes directives to add dynamically generated content to a static HTML page" ID="ID_815485533" CREATED="1797755122282" MODIFIED="1797755124884">
+<node TEXT="&lt;!--#name param1=&quot;value1&quot; param2=&quot;value&quot; --&gt;" ID="ID_1733011331" CREATED="1797755149571" MODIFIED="1797755151117"/>
+</node>
+<node TEXT="&lt;!--#printenv --&gt;" ID="ID_703102135" CREATED="1797755167530" MODIFIED="1797755169164">
+<node TEXT="prints environment variables" ID="ID_513798726" CREATED="1797755176075" MODIFIED="1797755177197"/>
 </node>
 </node>
 </node>
