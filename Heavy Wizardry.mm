@@ -106,7 +106,9 @@
 <node TEXT="for ARM32" ID="ID_1860698156" CREATED="1797477270025" MODIFIED="1797477275578">
 <node TEXT="arm-linux-gnueabi-objdump -d arm-ex01 | grep -A 9 &apos;&lt;main&gt;:&apos;" ID="ID_241921260" CREATED="1797477275993" MODIFIED="1797477276892"/>
 </node>
-<node TEXT="for AArch64" ID="ID_1760151354" CREATED="1797477672442" MODIFIED="1797477674084"/>
+<node TEXT="for AArch64" ID="ID_1760151354" CREATED="1797477672442" MODIFIED="1797477674084">
+<node TEXT="aarch64-linux-gnu-objdump -d arm64-ex01 | grep -A 9 &apos;&lt;main&gt;:&apos;" ID="ID_1724315983" CREATED="1797844831732" MODIFIED="1797844833510"/>
+</node>
 </node>
 </node>
 </node>
