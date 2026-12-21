@@ -1406,6 +1406,21 @@
 <node TEXT="&lt;!--#printenv --&gt;" ID="ID_703102135" CREATED="1797755167530" MODIFIED="1797755169164">
 <node TEXT="prints environment variables" ID="ID_513798726" CREATED="1797755176075" MODIFIED="1797755177197"/>
 </node>
+<node TEXT="&lt;!--#config errmsg=&quot;Error!&quot; --&gt;" ID="ID_474163291" CREATED="1797817141423" MODIFIED="1797817142274">
+<node TEXT="changes the SSI configuration (Example here: errmsg)" ID="ID_822166490" CREATED="1797817163490" MODIFIED="1797817178899"/>
+</node>
+<node TEXT="&lt;!--#echo var=&quot;DOCUMENT_NAME&quot; var=&quot;DATE_LOCAL&quot; --&gt;" ID="ID_10387532" CREATED="1797817215001" MODIFIED="1797817215724">
+<node TEXT="DOCUMENT_NAME: the current file&apos;s name&#xa;DOCUMENT_URI: the current file&apos;s URI&#xa;LAST_MODIFIED: timestamp of the last modification of the current file&#xa;DATE_LOCAL: local server time" ID="ID_708414954" CREATED="1797817224366" MODIFIED="1797817226174"/>
+</node>
+<node TEXT="&lt;!--#exec cmd=&quot;whoami&quot; --&gt;" ID="ID_1333212357" CREATED="1797817515928" MODIFIED="1797817517230">
+<node TEXT="executes the command given in the cmd parameter" ID="ID_760633573" CREATED="1797817526035" MODIFIED="1797817527060"/>
+</node>
+<node TEXT="&lt;!--#include virtual=&quot;index.html&quot; --&gt;" ID="ID_365846460" CREATED="1797817542560" MODIFIED="1797817544081">
+<node TEXT="Includes the file specified in the virtual parameter, only allows for the inclusion of files in the web root directory" ID="ID_260982351" CREATED="1797817553647" MODIFIED="1797817571652"/>
+</node>
+</node>
+<node TEXT="Exploitation" ID="ID_1114722421" CREATED="1797817586641" MODIFIED="1797817590440">
+<node TEXT="send payloads above to query" ID="ID_1577279790" CREATED="1797821195941" MODIFIED="1797821206278"/>
 </node>
 </node>
 </node>
