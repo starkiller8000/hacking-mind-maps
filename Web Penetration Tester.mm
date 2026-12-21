@@ -3,7 +3,7 @@
 <bookmarks/>
 <node TEXT="Web Penetration Tester" FOLDED="false" ID="ID_696401721" CREATED="1610381621824" MODIFIED="1793517364223" STYLE="oval">
 <font SIZE="18"/>
-<hook NAME="MapStyle" zoom="0.9090909">
+<hook NAME="MapStyle" zoom="0.75131476">
     <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" show_icon_for_attributes="true" auto_compact_layout="true" show_tags="UNDER_NODES" associatedTemplateLocation="template:/standard-1.6.mm" show_note_icons="true" fit_to_viewport="false" show_icons="BESIDE_NODES" showTagCategories="false"/>
     <tags category_separator="::"/>
 
@@ -74,7 +74,7 @@
 </stylenode>
 </map_styles>
 </hook>
-<hook NAME="AutomaticEdgeColor" COUNTER="9" RULE="ON_BRANCH_CREATION"/>
+<hook NAME="AutomaticEdgeColor" COUNTER="10" RULE="ON_BRANCH_CREATION"/>
 <node TEXT="Web Requests" FOLDED="true" POSITION="bottom_or_right" ID="ID_155081495" CREATED="1793517441838" MODIFIED="1793517458624">
 <edge COLOR="#ff0000"/>
 <node TEXT="HTTP Headers" ID="ID_562615685" CREATED="1793517481678" MODIFIED="1793517483015">
@@ -1292,7 +1292,7 @@
 </node>
 </node>
 </node>
-<node TEXT="Server-side Attacks" POSITION="bottom_or_right" ID="ID_244786936" CREATED="1797240992663" MODIFIED="1797240993418">
+<node TEXT="Server-side Attacks" FOLDED="true" POSITION="bottom_or_right" ID="ID_244786936" CREATED="1797240992663" MODIFIED="1797240993418">
 <edge COLOR="#7c007c"/>
 <node TEXT="SSRF" ID="ID_807207849" CREATED="1797306078177" MODIFIED="1797306080727">
 <node TEXT="Identification" ID="ID_1476337460" CREATED="1797298583945" MODIFIED="1797306111050">
