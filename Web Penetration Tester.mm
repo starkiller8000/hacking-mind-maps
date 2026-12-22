@@ -1448,6 +1448,9 @@
 </node>
 <node TEXT="Login Brute Forcing" POSITION="bottom_or_right" ID="ID_1129974529" CREATED="1797841537240" MODIFIED="1797841538748">
 <edge COLOR="#007c7c"/>
+<node TEXT="Basics" ID="ID_406089863" CREATED="1797903442222" MODIFIED="1797903451670">
+<node TEXT="Possible Combinations = Character Set Size^Password Length" ID="ID_848864004" CREATED="1797903452540" MODIFIED="1797903454628"/>
+</node>
 </node>
 </node>
 </map>
