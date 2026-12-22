@@ -98,6 +98,12 @@
 </richcontent>
 </node>
 </node>
+<node TEXT="for MIPS32" ID="ID_502975525" CREATED="1797915178850" MODIFIED="1797915259857">
+<node TEXT="mips-linux-gnu-gcc -fomit-frame-pointer -o mips-ex01 ex01.c" ID="ID_217809895" CREATED="1797915183194" MODIFIED="1797915185743"/>
+</node>
+<node TEXT="for MIPS64" ID="ID_1078963632" CREATED="1797915384437" MODIFIED="1797915388182">
+<node TEXT="mips64-linux-gnuabi64-gcc -fomit-frame-pointer -o mips64-ex01 ex01.c" ID="ID_473320784" CREATED="1797915388383" MODIFIED="1797915389103"/>
+</node>
 </node>
 <node TEXT="objdump" ID="ID_1831404569" CREATED="1797477230738" MODIFIED="1797477233912">
 <node TEXT="for x86_64" ID="ID_166400983" CREATED="1797477234288" MODIFIED="1797477248407">
@@ -108,6 +114,12 @@
 </node>
 <node TEXT="for AArch64" ID="ID_1760151354" CREATED="1797477672442" MODIFIED="1797477674084">
 <node TEXT="aarch64-linux-gnu-objdump -d arm64-ex01 | grep -A 9 &apos;&lt;main&gt;:&apos;" ID="ID_1724315983" CREATED="1797844831732" MODIFIED="1797844833510"/>
+</node>
+<node TEXT="for MIPS32" ID="ID_492725765" CREATED="1797915200617" MODIFIED="1797915264502">
+<node TEXT="mips-linux-gnu-objdump -d mips-ex01 | grep -A14 &apos;&lt;main&gt;:&apos;" ID="ID_1546242352" CREATED="1797915203287" MODIFIED="1797915204248"/>
+</node>
+<node TEXT="for MIPS64" ID="ID_1371785545" CREATED="1797915402018" MODIFIED="1797915406161">
+<node TEXT=" mips64-linux-gnuabi64-objdump -d mips64-ex01 | grep -A14 &apos;&lt;main&gt;:&apos;" ID="ID_204819193" CREATED="1797915406492" MODIFIED="1797915408276"/>
 </node>
 </node>
 </node>
