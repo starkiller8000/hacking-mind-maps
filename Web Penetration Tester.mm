@@ -1458,6 +1458,17 @@
 <node TEXT="grep -E &apos;[0-9]&apos; darkweb2017-lowercase.txt &gt; darkweb2017-number.txt" ID="ID_1335527297" CREATED="1798000868898" MODIFIED="1798000869591"/>
 <node TEXT="wc -l darkweb2017-number.txt" ID="ID_612961920" CREATED="1798000875673" MODIFIED="1798000876286"/>
 </node>
+<node TEXT="HTTP Authentication" ID="ID_393477800" CREATED="1798001275944" MODIFIED="1798001276638">
+<node TEXT="Example:" ID="ID_1965836375" CREATED="1798003443781" MODIFIED="1798003449089">
+<node TEXT="GET /protected_resource HTTP/1.1&#xa;Host: www.example.com&#xa;Authorization: Basic YWxpY2U6c2VjcmV0MTIz" ID="ID_1292576548" CREATED="1798003449350" MODIFIED="1798003450342"/>
+</node>
+<node TEXT="Exploiting with Hydra" ID="ID_110911717" CREATED="1798003464379" MODIFIED="1798003473064">
+<node TEXT="hydra -l basic-auth-user -P 2023-200_most_used_passwords.txt 127.0.0.1 http-get / -s 81" ID="ID_1498738883" CREATED="1798003492448" MODIFIED="1798003493967">
+<node TEXT="-l: username" ID="ID_1990779625" CREATED="1798005443185" MODIFIED="1798005449558"/>
+<node TEXT="-s port" ID="ID_441310709" CREATED="1798005450520" MODIFIED="1798005453360"/>
+</node>
+</node>
+</node>
 </node>
 </node>
 </node>
