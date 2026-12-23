@@ -1450,6 +1450,14 @@
 <edge COLOR="#007c7c"/>
 <node TEXT="Basics" ID="ID_406089863" CREATED="1797903442222" MODIFIED="1797903451670">
 <node TEXT="Possible Combinations = Character Set Size^Password Length" ID="ID_848864004" CREATED="1797903452540" MODIFIED="1797903454628"/>
+<node TEXT="Use grep to extract passwords" ID="ID_183149136" CREATED="1798000815445" MODIFIED="1798000827500">
+<node TEXT="wget https://raw.githubusercontent.com/danielmiessler/SecLists/refs/heads/master/Passwords/Common-Credentials/darkweb2017_top-10000.txt" ID="ID_460254649" CREATED="1798000837521" MODIFIED="1798000839259"/>
+<node TEXT="grep -E &apos;^.{8,}$&apos; darkweb2017_top-10000.txt &gt; darkweb2017-minlength.txt" ID="ID_1312517552" CREATED="1798000850744" MODIFIED="1798000851153"/>
+<node TEXT="grep -E &apos;[A-Z]&apos; darkweb2017-minlength.txt &gt; darkweb2017-uppercase.txt" ID="ID_273125860" CREATED="1798000857671" MODIFIED="1798000858136"/>
+<node TEXT="grep -E &apos;[a-z]&apos; darkweb2017-uppercase.txt &gt; darkweb2017-lowercase.txt" ID="ID_167886050" CREATED="1798000863549" MODIFIED="1798000863983"/>
+<node TEXT="grep -E &apos;[0-9]&apos; darkweb2017-lowercase.txt &gt; darkweb2017-number.txt" ID="ID_1335527297" CREATED="1798000868898" MODIFIED="1798000869591"/>
+<node TEXT="wc -l darkweb2017-number.txt" ID="ID_612961920" CREATED="1798000875673" MODIFIED="1798000876286"/>
+</node>
 </node>
 </node>
 </node>
