@@ -1551,6 +1551,15 @@
 </node>
 </node>
 </node>
+<node TEXT="Username Anarchy" ID="ID_1349698963" CREATED="1798178672795" MODIFIED="1798178679624">
+<node TEXT="Installation" ID="ID_1281260804" CREATED="1798183209684" MODIFIED="1798183213422">
+<node TEXT="starkiller9000000@htb[/htb]$ sudo apt install ruby -y&#xa;starkiller9000000@htb[/htb]$ git clone https://github.com/urbanadventurer/username-anarchy.git&#xa;starkiller9000000@htb[/htb]$ cd username-anarchy" ID="ID_535770993" CREATED="1798183213690" MODIFIED="1798183215177"/>
+</node>
+<node TEXT="Usage" ID="ID_296088395" CREATED="1798183648405" MODIFIED="1798183650466">
+<node TEXT="./username-anarchy Jane Smith &gt; jane_smith_usernames.txt" ID="ID_347655931" CREATED="1798183651823" MODIFIED="1798183652689"/>
+</node>
+</node>
+</node>
 </node>
 </node>
 </node>
