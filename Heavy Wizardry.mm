@@ -128,6 +128,9 @@
 <node TEXT="riscv64-linux-gnu-objdump -d riscv64-ex01 | grep -A14 &quot;&lt;main&gt;:&quot;" ID="ID_456473498" CREATED="1798013468631" MODIFIED="1798013469635"/>
 </node>
 </node>
+<node TEXT="Assembly code execution" ID="ID_339909605" CREATED="1798188042386" MODIFIED="1798188068654">
+<node TEXT="$ nasm -f elf64 -o c2-1.o c2-1.asm&#xa;$ x86_64-linux-gnu-ld -o c2-0s c2-1.o&#xa;$ qemu-x86_64-static ./c2-0s&#xa;$ echo $?" ID="ID_584415861" CREATED="1798188068832" MODIFIED="1798188069865"/>
+</node>
 </node>
 </node>
 </map>
