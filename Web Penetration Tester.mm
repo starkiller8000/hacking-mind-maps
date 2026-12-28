@@ -1567,6 +1567,10 @@
 <node TEXT="Interactive mode" ID="ID_108060978" CREATED="1798183777367" MODIFIED="1798183781217">
 <node TEXT="cupp -i" ID="ID_524377185" CREATED="1798183781376" MODIFIED="1798183782279"/>
 </node>
+<node TEXT=" filter password list and usage example" ID="ID_1676079976" CREATED="1798209493686" MODIFIED="1798209633006">
+<node TEXT="grep -E &apos;^.{6,}$&apos; jane.txt | grep -E &apos;[A-Z]&apos; | grep -E &apos;[a-z]&apos; | grep -E &apos;[0-9]&apos; | grep -E &apos;([!@#$%^&amp;*].*){2,}&apos; &gt; jane-filtered.txt" ID="ID_1002767834" CREATED="1798209508184" MODIFIED="1798209510772"/>
+<node TEXT="hydra -L jane_smith_usernames.txt -P jane-filtered.txt IP -s PORT -f http-post-form &quot;/:username=^USER^&amp;password=^PASS^:Invalid credentials&quot;" ID="ID_136462595" CREATED="1798209633999" MODIFIED="1798209634563"/>
+</node>
 </node>
 </node>
 </node>
