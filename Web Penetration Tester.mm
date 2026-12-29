@@ -74,7 +74,7 @@
 </stylenode>
 </map_styles>
 </hook>
-<hook NAME="AutomaticEdgeColor" COUNTER="10" RULE="ON_BRANCH_CREATION"/>
+<hook NAME="AutomaticEdgeColor" COUNTER="11" RULE="ON_BRANCH_CREATION"/>
 <node TEXT="Web Requests" FOLDED="true" POSITION="bottom_or_right" ID="ID_155081495" CREATED="1793517441838" MODIFIED="1793517458624">
 <edge COLOR="#ff0000"/>
 <node TEXT="HTTP Headers" ID="ID_562615685" CREATED="1793517481678" MODIFIED="1793517483015">
