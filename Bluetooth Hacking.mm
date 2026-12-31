@@ -91,6 +91,7 @@
 </node>
 <node TEXT="Cryptanalysis Side-Channel Attacks" POSITION="bottom_or_right" ID="ID_1989737100" CREATED="1798437260787" MODIFIED="1798437261600">
 <edge COLOR="#0000ff"/>
+<node TEXT="Timing Attacks" ID="ID_1303376572" CREATED="1798686135503" MODIFIED="1798686138463"/>
 </node>
 <node TEXT="Microprocessor Vulnerabilities" POSITION="bottom_or_right" ID="ID_857559166" CREATED="1798438323179" MODIFIED="1798438324553">
 <edge COLOR="#00ff00"/>
